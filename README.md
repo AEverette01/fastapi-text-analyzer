@@ -1,0 +1,1 @@
+A lightweight NLP microservice built with FastAPI and deployed on Render. It exposes three core endpoints: /health for service monitoring, /summarize for structured text summarization, and /analyze-sentiment for template-based sentiment analysis, all documented and testable via Swagger UI.
